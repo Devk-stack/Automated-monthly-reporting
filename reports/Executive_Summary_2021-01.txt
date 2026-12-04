@@ -1,0 +1,25 @@
+In January 2021, reported COVID-19 deaths were 484,000 (+47% vs prior month) and cases 22,070,633 (+28%); Europe accounted for 39% of deaths.
+
+Surge watchlist:
+- Zambia: cases +1518% (33,681)
+- Ireland: cases +786% (109,794)
+- Mozambique: cases +659% (19,543)
+- Bolivia: cases +557% (59,802)
+- Zimbabwe: cases +547% (20,308)
+- Thailand: cases +484% (12,641)
+- Cuba: cases +411% (14,636)
+- Ghana: cases +353% (13,101)
+- Spain: cases +299% (940,339)
+- Rwanda: cases +279% (7,301)
+
+Top per-capita death rates:
+- Gibraltar: 2050 per million
+- Portugal: 594 per million
+- United Kingdom: 577 per million
+- Czechia: 513 per million
+- Slovakia: 508 per million
+- Slovenia: 460 per million
+- Lithuania: 438 per million
+- Latvia: 395 per million
+- Liechtenstein: 356 per million
+- Hungary: 349 per million

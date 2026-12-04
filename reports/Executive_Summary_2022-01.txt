@@ -1,0 +1,25 @@
+In January 2022, reported COVID-19 deaths were 268,246 (+36% vs prior month) and cases 94,694,159 (+389%); Europe accounted for 39% of deaths.
+
+Surge watchlist:
+- Japan: cases +20086% (937,849)
+- Philippines: cases +10355% (707,182)
+- Kuwait: cases +7143% (119,151)
+- Israel: cases +6376% (1,417,893)
+- Saudi Arabia: cases +4543% (126,978)
+- Bahrain: cases +4097% (82,504)
+- Paraguay: cases +3870% (100,238)
+- Costa Rica: cases +3712% (112,957)
+- Tunisia: cases +3066% (178,312)
+- Uruguay: cases +2931% (237,892)
+
+Top per-capita death rates:
+- Trinidad and Tobago: 433 per million
+- Bulgaria: 382 per million
+- Georgia: 369 per million
+- Croatia: 360 per million
+- Bosnia and Herzegovina: 328 per million
+- San Marino: 327 per million
+- British Virgin Islands: 319 per million
+- Hungary: 293 per million
+- Greece: 291 per million
+- Poland: 272 per million

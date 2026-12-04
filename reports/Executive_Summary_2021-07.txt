@@ -1,0 +1,25 @@
+In July 2021, reported COVID-19 deaths were 234,213 (-9% vs prior month) and cases 13,410,750 (+24%); Asia accounted for 37% of deaths.
+
+Surge watchlist:
+- Israel: cases +1194% (19,235)
+- Myanmar: cases +1114% (116,365)
+- Malawi: cases +921% (12,512)
+- Cyprus: cases +913% (22,808)
+- Vietnam: cases +897% (85,433)
+- Senegal: cases +803% (13,722)
+- Mozambique: cases +756% (34,056)
+- Zimbabwe: cases +623% (51,259)
+- Fiji: cases +513% (19,548)
+- Kyrgyzstan: cases +471% (36,174)
+
+Top per-capita death rates:
+- British Virgin Islands: 766 per million
+- Namibia: 541 per million
+- Ecuador: 517 per million
+- Paraguay: 344 per million
+- Tunisia: 325 per million
+- Seychelles: 289 per million
+- Colombia: 287 per million
+- Oman: 219 per million
+- Suriname: 215 per million
+- Fiji: 184 per million
