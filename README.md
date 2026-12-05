@@ -4,7 +4,6 @@
 
 ![Key chart](charts/2022_01_01_trend.png)
 
-
 ## The answer
 **A single command (`python run_report.py --month 2022-01`) turns a 98 MB raw daily file into a board-ready deck, an Excel workbook and an email summary, so the monthly reporting cycle becomes a re-run instead of a rebuild.**
 
@@ -16,7 +15,7 @@
 
 ![2022 01 03 top countries](charts/2022_01_03_top_countries.png)
 
-_Interactive dashboard: download `dashboard.html` and open it in any browser (GitHub shows HTML files as code, not as a page)._
+*Interactive dashboard: [open it live](https://devk-stack.github.io/Automated-monthly-reporting/dashboard.html) (also in the repo as `dashboard.html`).*
 
 ## What we found
 1. In January 2022, reported COVID-19 deaths were 268,246 (+36% vs prior month) and cases 94,694,159 (+389%); Europe accounted for 39% of deaths.
@@ -29,10 +28,6 @@ _Interactive dashboard: download `dashboard.html` and open it in any browser (Gi
 - Extend the same pattern to financial, operational or PMO metrics.
 
 > **Data note:** Counts are as reported and depend on national testing and reporting practices; reporting changes after 2022 make later months less comparable. The surge rule is a simple screen, not a forecast.
-
-> **[Open the live dashboard](https://devk-stack.github.io/Automated-monthly-reporting/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
-
-![Key chart](charts/2022_01_01_trend.png)
 
 ## How we got there
 1. DuckDB reads the raw daily file and builds country-month rollups with SQL window logic (prior month, same month last year).
