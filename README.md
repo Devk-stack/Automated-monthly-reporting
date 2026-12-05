@@ -1,5 +1,9 @@
 # Automated monthly executive reporting: one command, three deliverables
 
+> **[Open the live dashboard](https://devk-stack.github.io/Automated-monthly-reporting/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
+
+![Key chart](charts/2022_01_01_trend.png)
+
 
 ## The answer
 **A single command (`python run_report.py --month 2022-01`) turns a 98 MB raw daily file into a board-ready deck, an Excel workbook and an email summary, so the monthly reporting cycle becomes a re-run instead of a rebuild.**
