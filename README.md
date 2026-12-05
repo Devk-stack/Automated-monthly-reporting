@@ -26,6 +26,10 @@ _Interactive dashboard: download `dashboard.html` and open it in any browser (Gi
 
 > **Data note:** Counts are as reported and depend on national testing and reporting practices; reporting changes after 2022 make later months less comparable. The surge rule is a simple screen, not a forecast.
 
+> **[Open the live dashboard](https://devk-stack.github.io/Automated-monthly-reporting/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
+
+![Key chart](charts/2022_01_01_trend.png)
+
 ## How we got there
 1. DuckDB reads the raw daily file and builds country-month rollups with SQL window logic (prior month, same month last year).
 2. Python computes headline KPIs, ranks and the surge watchlist (rule: cases at least double with 5,000+ cases).
